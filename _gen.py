@@ -606,8 +606,8 @@ root = os.path.dirname(os.path.abspath(__file__))
 for p in PRODUCTS:
     d = os.path.join(root, 'systems', p['key'])
     os.makedirs(d, exist_ok=True)
-    with io.open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as f:
+    with io.open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='') as f:
         f.write(build(p))
-    with io.open(os.path.join(root, 'systems', p['key'] + '.html'), 'w', encoding='utf-8') as f:
+    with io.open(os.path.join(root, 'systems', p['key'] + '.html'), 'w', encoding='utf-8', newline='') as f:
         f.write(REDIRECT % {'slug': p['slug']})
     print('wrote %-34s %s' % (p['slug'], '(hidden)' if p.get('hidden') else ''))
