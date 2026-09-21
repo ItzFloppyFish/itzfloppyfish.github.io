@@ -538,6 +538,69 @@ PRODUCTS = [
     },
     # ------------------------------------------------------------------
     {
+        'key': 'essential-cartoon-ui-pack',
+        'slug': '/systems/essential-cartoon-ui-pack/',
+        'title': 'Essential Cartoon UI Pack',
+        'meta': 'A complete pack of bold, cartoon-styled Roblox UI: buttons, menus, frames and HUD components, with secure server-side handling. Built by Viral Templates.',
+        'lead': 'A complete pack of bold, cartoon-styled UI elements, front end and back end, ready to drop into a live game. Buttons, menus, frames and HUD components, with white panels and heavy outlines that hold up against bright, colourful Roblox maps.',
+        'banner': '''    <div class="ffpartner">
+      <span class="ffpartner-b">Partner</span>
+      <span class="ffpartner-t">Built by <b>Viral Templates</b>. On sale here, and supported by them directly.</span>
+    </div>
+''',
+        'singleTier': True,
+        'tiers': False,
+        'groups_sub': 'Every system has its own configuration module, so prices, rewards, timers and visuals change without touching the core scripts.',
+        'groups': [
+            {'t': 'Monetisation', 'i': [
+                'Complete Robux shop', 'Game Pass shop and gifting',
+                'Developer Product shop and gifting', 'Packs system']},
+            {'t': 'Rewards &amp; retention', 'i': [
+                'Daily login rewards', 'Playtime rewards', 'Group rewards',
+                'Wheel spin with free-spin countdown', 'Purchasable extra spins']},
+            {'t': 'Player engagement', 'i': [
+                'Redeemable codes', 'Top players leaderboard',
+                'Side promotions', 'Animated notification system']},
+            {'t': 'Player experience', 'i': [
+                'Animated loading screen with skip', 'Settings menu with music and SFX sliders',
+                'Background music system', 'Cash gain and loss animations',
+                'Purchase celebration confetti', 'Prompt UI effects',
+                'Fully animated buttons and UI']},
+            {'t': 'Backend &amp; admin', 'i': [
+                'Secure data saving via ProfileStore', 'Server-side purchase validation',
+                'Admin commands: GiveCash, GivePack, GivePass, GiveProduct',
+                'Clean, organised, expandable codebase']},
+        ],
+        'premKey': '0hoa7',
+        'premPrice': '$19.99',
+        'paidName': 'UI Pack',
+        'featsLabel': 'Highlights',
+        'priceNote': 'Instant download',
+        'buyFoot': 'Sold by Viral Templates. Checkout opens on their store.',
+        'buy_paid': [
+            '11+ complete UI systems',
+            'Front end and back end included',
+            'Secure server-side validation',
+            'ProfileStore data saving',
+            'Config modules for every system',
+        ],
+        'extraBtns': [
+            {'label': 'Try it in Roblox', 'href': 'https://www.roblox.com/games/94855652646738/Essential-Cartoony-UI-Pack', 'icon': 'play'},
+            {'label': 'Viral Templates terms', 'href': 'https://viraltemplates.co/terms', 'icon': 'doc'},
+        ],
+        'media': [
+            {'type': 'video', 'id': 'm73Zk19dhxI'},
+            {'type': 'image', 'src': '/images/CartoonUiPackMain.jpg'},
+            {'type': 'image', 'src': '/images/1CartoonUiPack.jpg'},
+            {'type': 'image', 'src': '/images/2CartoonUiPack.jpg'},
+        ],
+        'ogimg': '/images/CartoonUiPackMain.jpg',
+        'pitch': ('Want to see your product on this page?',
+                  'If you have built something for Roblox and think it fits here, get in touch and we can work something out.',
+                  'Get in touch', '/contact/'),
+    },
+    # ------------------------------------------------------------------
+    {
         'key': 'essential-ui-pack',
         'slug': '/systems/essential-ui-pack/',
         'title': 'Essential STUD UI Pack',

@@ -14,7 +14,8 @@ Everything about a product lives in one place: the `PRODUCTS` list in `_gen.py`.
    `FEATURED` array in `index.html`.
 5. Listings are newest first: put the new product at the top of `SYSTEMS`,
    `FEATURED` and `PRODUCTS`, and move `badge:"New"` onto it from the product
-   that had it.
+   that had it. Partner products are the exception, they stay at the bottom of
+   all three, newest first among themselves.
 
 `_gen.py` is a local tool. It is never fetched by the browser.
 
