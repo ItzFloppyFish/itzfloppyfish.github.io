@@ -350,6 +350,53 @@ COMMON_BOTH = [
 PRODUCTS = [
     # ------------------------------------------------------------------
     {
+        'key': 'asmr-needoh',
+        'slug': '/systems/asmr-needoh/',
+        'title': 'ASMR Needoh',
+        'meta': 'A walkable ASMR Needoh for Roblox. Stand on it and it squashes flat, bulges out sideways and springs back. Free model and both scripts, or the drop-in build.',
+        'lead': 'A Needoh you can actually stand on. It gives way under your weight, squashing flat and bulging out sideways with a soft squish the moment you land on it, then springs back up with a slight wobble once you step off. Pitch and volume shift on every squish, so it never sounds quite the same twice.',
+        'video_url': 'https://www.youtube.com/watch?v=NrV2c84-YGU',
+        'tiers_sub': 'Same system either way. One you build, one is ready to go.',
+        'both': COMMON_BOTH,
+        'free_sub': 'Build it yourself from the video.',
+        'free_items': [
+            'The Needoh Blender model',
+            'Both scripts, copyable below',
+            'You put it together yourself',
+        ],
+        'paid_sub': 'Everything ready to go.',
+        'paid_items': [
+            'Model and both scripts in one file',
+            'Already organised, just drag it in',
+            'No setup work',
+        ],
+        'note': 'Nothing is held back from the free version. You are paying for the setup time, not for extra features.',
+        'vault_sub': 'Copy either one straight into Studio.',
+        'freeKey': 'ST1LP',
+        'premKey': 'pGRJ5',
+        'premPrice': '$1.99',
+        'freeLabel': 'Download the free model',
+        'buy_free': [
+            'The Needoh Blender model',
+            'Both scripts (copyable below)',
+        ],
+        'buy_paid': [
+            'Model and both scripts in one file',
+            'Already organised, just drag it in',
+            'No setup work',
+        ],
+        'media': [
+            {'type': 'video', 'id': 'NrV2c84-YGU'},
+            {'type': 'image', 'src': '/images/NeedohThumbnail.jpg'},
+        ],
+        'ogimg': '/images/NeedohThumbnail.jpg',
+        'scripts': [
+            {'name': 'ASMRCore', 'kind': 'ModuleScript', 'file': '/scripts/asmr-needoh/ASMRCore.lua'},
+            {'name': 'Needoh', 'kind': 'LocalScript', 'file': '/scripts/asmr-needoh/Needoh.lua'},
+        ],
+    },
+    # ------------------------------------------------------------------
+    {
         'key': 'asmr-butter',
         'slug': '/systems/asmr-butter/',
         'title': 'ASMR Butter',

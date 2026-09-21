@@ -12,6 +12,9 @@ Everything about a product lives in one place: the `PRODUCTS` list in `_gen.py`.
    `systems/<slug>.html` redirect stub.
 4. Add the same product to the `SYSTEMS` array in `systems/index.html` and the
    `FEATURED` array in `index.html`.
+5. Listings are newest first: put the new product at the top of `SYSTEMS`,
+   `FEATURED` and `PRODUCTS`, and move `badge:"New"` onto it from the product
+   that had it.
 
 `_gen.py` is a local tool. It is never fetched by the browser.
 
