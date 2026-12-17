@@ -340,6 +340,7 @@ BUTTER_VIDEO_ID = 'TR973nb8pCE'
 UIPACK_KEY      = 'qSt5A'  # Viral Templates listing; checkout is on their store
 STUDPACK_KEY    = 'r0RFO'
 ICONPACK_KEY    = '97roH'  # Vectorist listing; checkout is on their store
+STUDUIV2_KEY    = 'mt2R8'  # Viral Templates listing; checkout is on their store
 
 
 COMMON_BOTH = [
@@ -356,22 +357,32 @@ PRODUCTS = [
         'slug': '/systems/ultimate-stud-asset-pack/',
         'title': 'Ultimate Stud Asset Pack',
         'meta': 'Over 400 stud-style Roblox models across 11 categories: vehicles, animals, buildings, rewards and more. Drag and drop into Studio.',
-        'lead': 'Over 400 stud-style models across 11 categories, built to drag and drop straight into Studio. Vehicles, animals, buildings, scenery and reward props, all in the same bright, blocky look, so a whole map holds together without mixing styles.',
+        'lead': 'Over 400 stud-style models across 11 categories, built to drag and drop straight into Studio. Buildings, props, obby parts, simulator collectibles, vehicles, animals, nature and terrain, all in the same bright, blocky look, so a whole map holds together without mixing styles.',
         'singleTier': True,
         'tiers': False,
-        'groups_sub': 'A taste of what is in the pack. Every model shares the same stud style, so anything you place sits naturally next to everything else.',
+        'groups_sub': '405 models across 11 categories, in six sets. Every model shares the same stud style, so anything you place sits naturally next to everything else.',
         'groups': [
-            {'t': 'Vehicles', 'i': [
-                'Steam train', 'Helicopter', 'Fire truck', 'Cars', 'Pirate ship']},
-            {'t': 'Animals', 'i': [
-                'Sheep', 'Fox', 'Penguin', 'Pig']},
-            {'t': 'Buildings &amp; landmarks', 'i': [
-                'Windmill', 'Lighthouse', 'Ferris wheel', 'Carousel']},
-            {'t': 'Rewards &amp; currency', 'i': [
-                'Treasure chests', 'Mystery blocks', 'Coins, cash and money bags',
-                'Crystals', 'Eggs', 'Spin wheel']},
-            {'t': 'Scenery', 'i': [
-                'Trees', 'Clouds', 'Hot air balloons', 'Blimp']},
+            {'t': 'Props, interior &amp; obby &middot; 111', 'i': [
+                'Fireplace, bookshelf, sofa and bench', 'Barrels, crates and street lamps',
+                'Arcade, claw and vending machines', 'Jukebox, boombox and billboard',
+                'Finish arch, jump pads and target dummy', 'Playground slide and sandcastle']},
+            {'t': 'Buildings &middot; 77', 'i': [
+                'Houses, bakery and potion shop', 'Lighthouse and clock tower',
+                'Ferris wheel and windmill', 'Market stalls and gazebo',
+                'Fountain, well and bridge']},
+            {'t': 'Simulator &amp; collectibles &middot; 66', 'i': [
+                'Treasure chests', 'Eggs and mystery blocks', 'Crystals and money bags',
+                'Spin wheel and leaderboard', 'Portal and locked world gate', 'Merchant wagon']},
+            {'t': 'Nature &middot; 61', 'i': [
+                'Oak, pine, palm, cherry and autumn trees', 'Treehouse and giant tree',
+                'Giant mushrooms', 'Rocks, bushes and flowers', 'Planters and hay bales']},
+            {'t': 'Vehicles &amp; animals &middot; 55', 'i': [
+                'Fire truck, bus, police car and sports car', 'Steam train and ice cream van',
+                'Go-kart, helicopter and biplane',
+                'Horse, cow, pig, sheep and chicken', 'Fox, penguin, bear and bunny']},
+            {'t': 'Terrain &amp; sky &middot; 35', 'i': [
+                'Floating islands', 'Cliffs and waterfalls', 'Mountains and clouds',
+                'Hot air balloons and blimp']},
         ],
         'premKey': STUDPACK_KEY,
         'premPrice': '$14.99',
@@ -379,13 +390,17 @@ PRODUCTS = [
         'featsLabel': 'Highlights',
         'priceNote': 'Instant download',
         'buy_paid': [
-            '400+ stud-style models',
-            '11 categories',
+            '405 stud-style models',
+            '11 categories in six sets',
             'Drag and drop into Studio',
             'One consistent art style',
         ],
         'media': [
             {'type': 'image', 'src': '/images/StudAssetPackMain.jpg'},
+            {'type': 'image', 'src': '/images/StudAssetSimBuildings.jpg'},
+            {'type': 'image', 'src': '/images/StudAssetNatureVehicles.jpg'},
+            {'type': 'image', 'src': '/images/StudAssetProps.jpg'},
+            {'type': 'image', 'src': '/images/StudAssetTerrainSky.jpg'},
         ],
         'ogimg': '/images/StudAssetPackMain.jpg',
     },
@@ -576,6 +591,82 @@ PRODUCTS = [
             {'name': 'ASMRKeyboard', 'kind': 'LocalScript', 'file': '/scripts/asmr-keyboard/ASMRKeyboard.lua'},
             {'name': 'KeyColour', 'kind': 'Script', 'file': '/scripts/asmr-keyboard/KeyColour.lua'},
         ],
+    },
+    # ------------------------------------------------------------------
+    {
+        'key': 'essential-stud-ui-v2',
+        'slug': '/systems/essential-stud-ui-v2/',
+        'title': 'Essential Stud UI Pack V2',
+        'meta': '21 fully scripted Roblox UI frames, a loading screen and a full HUD in one stud style: shops, rewards, trading, rebirth, admin panel and more. Built by Viral Templates.',
+        'lead': 'Everything a modern Roblox simulator needs on screen. 21 frames, a loading screen and a full HUD, all in one consistent stud style, and every one of them scripted front end and back end. Drop it in, set your config and play.',
+        'banner': '''    <div class="ffpartner">
+      <span class="ffpartner-b">Partner</span>
+      <span class="ffpartner-t">Built by <b>Viral Templates</b>. On sale here, and supported by them directly.</span>
+    </div>
+''',
+        'singleTier': True,
+        'tiers': False,
+        'groups_sub': 'Prices, rewards, timers and products all live in config modules, so you change them without touching the core scripts.',
+        'groups': [
+            {'t': 'Shops &amp; monetisation', 'i': [
+                'One scrolling shop: passes, products, bundles, starter pack, season pass, server boosts and codes',
+                'Gear shop with limited stock and timed restocks',
+                'Crates: open x1, x3, x10 or auto, with odds shown',
+                'Gift any Robux item to a player']},
+            {'t': 'Rewards &amp; retention', 'i': [
+                '7-day daily reward streak with Skip All',
+                'Time rewards', 'Spin wheel with free timed spins',
+                'Offline earnings, with a Robux double', 'Group rewards', 'Invite friends rewards']},
+            {'t': 'Progression', 'i': [
+                'Index collection book per world', 'Inventory with search, filters and favourites',
+                'Hotbar and backpack', 'Rebirth with Robux skip', 'Stat upgrades',
+                'Trading with side-by-side offers']},
+            {'t': 'Game &amp; admin', 'i': [
+                'Admin panel: announcements, events, restarts, give cash',
+                'Settings: music, SFX, graphics and particles', 'Update log',
+                'NPC dialogue', 'Loading screen with tips and skip',
+                'Popups: notifications, confirms, item info and pickers']},
+            {'t': 'Full HUD', 'i': [
+                'Side menu and quick-travel bar', 'Currency display',
+                'Reward tabs with live timers', 'Boost timers and notification badges',
+                'Promo buttons']},
+            {'t': 'Under the hood', 'i': [
+                'ProfileStore data saving', 'Server-side checks on every purchase',
+                'Config modules for every system',
+                'Admin commands: GiveCash, GivePack, GivePass, GiveProduct',
+                'Clean code with every button and template named']},
+        ],
+        'premKey': STUDUIV2_KEY,
+        'premPrice': '$24.99',
+        'premOriginal': '$99.99',
+        'paidName': 'UI Pack V2',
+        'featsLabel': 'Highlights',
+        'priceNote': 'Instant download',
+        'buyFoot': 'Sold by Viral Templates. Checkout opens on their store.',
+        'buy_paid': [
+            '21 frames, loading screen and full HUD',
+            'Front end and back end included',
+            'Server-side checks on every purchase',
+            'ProfileStore data saving',
+            'Config modules for every system',
+        ],
+        'extraBtns': [
+            {'label': 'Viral Templates terms', 'href': 'https://viraltemplates.co/terms/', 'icon': 'doc'},
+        ],
+        'media': [
+            {'type': 'image', 'src': '/images/StudUiV2Main.jpg'},
+            {'type': 'image', 'src': '/images/StudUiV2Overview.jpg'},
+            {'type': 'image', 'src': '/images/StudUiV2Features.jpg'},
+            {'type': 'image', 'src': '/images/StudUiV2Shops.jpg'},
+            {'type': 'image', 'src': '/images/StudUiV2Rewards.jpg'},
+            {'type': 'image', 'src': '/images/StudUiV2Progression.jpg'},
+            {'type': 'image', 'src': '/images/StudUiV2Admin.jpg'},
+            {'type': 'image', 'src': '/images/StudUiV2Hud.jpg'},
+        ],
+        'ogimg': '/images/StudUiV2Main.jpg',
+        'pitch': ('Want to see your product on this page?',
+                  'If you have built something for Roblox and think it fits here, get in touch and we can work something out.',
+                  'Get in touch', '/contact/'),
     },
     # ------------------------------------------------------------------
     {
