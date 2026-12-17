@@ -115,6 +115,9 @@
       (prem ? ICON.spark : ICON.check) + '<span>' + esc(text) + '</span></div>';
   }
 
+  /* Every price on the site is USD, shown as a small tag after the figure. */
+  var CUR = '<span class="ff-cur">USD</span>';
+
   function isPlaceholder(k) { return !k || /^(TODO|REPLACE|XXXX)/i.test(k); }
 
   function payBtn(key, cls, inner) {
@@ -136,12 +139,12 @@
 
     var freeBtn = payBtn(P.freeKey, 'ffbtn-ghost', ICON.down + P.freeLabel);
     var premBtn = payBtn(P.premKey, 'ffbtn-prem',
-      ICON.spark + 'Get ' + esc(P.paidName) + ' · ' + esc(P.premPrice));
+      ICON.spark + '<span>Get ' + esc(P.paidName) + ' · ' + esc(P.premPrice) + CUR + '</span>');
 
     if (P.singleTier) {
       var showOrig1 = P.premOriginal && P.premOriginal !== P.premPrice;
       bc.innerHTML =
-        '<div class="ff-pr-row"><span class="ff-pr">' + esc(P.premPrice) + '</span>' +
+        '<div class="ff-pr-row"><span class="ff-pr">' + esc(P.premPrice) + '</span>' + CUR +
         (showOrig1 ? '<span class="ff-pr-orig">' + esc(P.premOriginal) + '</span>' : '') + '</div>' +
         '<div class="ff-pr-note">' + esc(P.priceNote || 'Instant download') + '</div>' +
         premBtn +
@@ -166,7 +169,7 @@
     } else {
       var showOrig = P.premOriginal && P.premOriginal !== P.premPrice;
       bc.innerHTML =
-        '<div class="ff-pr-row"><span class="ff-pr">' + esc(P.premPrice) + '</span>' +
+        '<div class="ff-pr-row"><span class="ff-pr">' + esc(P.premPrice) + '</span>' + CUR +
         (showOrig ? '<span class="ff-pr-orig">' + esc(P.premOriginal) + '</span>' : '') + '</div>' +
         '<div class="ff-pr-note">Instant download</div>' +
         premBtn + freeBtn;
@@ -361,7 +364,7 @@
     var bar = document.createElement('div');
     bar.className = 'ffbar';
     bar.innerHTML =
-      '<span class="ffbar-pr"><span class="a">' + esc(P.paidName) + '</span><span class="b">' + esc(P.premPrice) + '</span></span>' +
+      '<span class="ffbar-pr"><span class="a">' + esc(P.paidName) + '</span><span class="b">' + esc(P.premPrice) + CUR + '</span></span>' +
       (P.singleTier || isPlaceholder(P.freeKey) ? '' :
         '<a class="ffbtn ffbtn-ghost" href="' + PAYHIP + esc(P.freeKey) + '" target="_blank" rel="noopener">Free</a>') +
       '<a class="ffbtn ffbtn-prem" href="' + PAYHIP + esc(P.premKey) + '" target="_blank" rel="noopener">Get ' + esc(P.paidName) + '</a>';

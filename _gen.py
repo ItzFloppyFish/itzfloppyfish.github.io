@@ -108,7 +108,7 @@ def tiers_section(p):
         'paid_lc': p['paidName'].lower(),
         'tiers_sub': p['tiers_sub'], 'both': both,
         'free_card': tier_card('Free', 'Free', p['free_sub'], p['free_items'], False),
-        'paid_card': tier_card(p['paidName'], p['premPrice'], p['paid_sub'], p['paid_items'], True),
+        'paid_card': tier_card(p['paidName'], p['premPrice'] + '<span class="ff-cur">USD</span>', p['paid_sub'], p['paid_items'], True),
         'note': p['note'],
     }
 
@@ -338,6 +338,8 @@ BUTTER_FREE_KEY = 'lzCJM'
 BUTTER_PAID_KEY = '8oPMH'
 BUTTER_VIDEO_ID = 'TR973nb8pCE'
 UIPACK_KEY      = 'qSt5A'  # Viral Templates listing; checkout is on their store
+STUDPACK_KEY    = 'r0RFO'
+ICONPACK_KEY    = '97roH'  # Vectorist listing; checkout is on their store
 
 
 COMMON_BOTH = [
@@ -348,6 +350,45 @@ COMMON_BOTH = [
 ]
 
 PRODUCTS = [
+    # ------------------------------------------------------------------
+    {
+        'key': 'ultimate-stud-asset-pack',
+        'slug': '/systems/ultimate-stud-asset-pack/',
+        'title': 'Ultimate Stud Asset Pack',
+        'meta': 'Over 400 stud-style Roblox models across 11 categories: vehicles, animals, buildings, rewards and more. Drag and drop into Studio.',
+        'lead': 'Over 400 stud-style models across 11 categories, built to drag and drop straight into Studio. Vehicles, animals, buildings, scenery and reward props, all in the same bright, blocky look, so a whole map holds together without mixing styles.',
+        'singleTier': True,
+        'tiers': False,
+        'groups_sub': 'A taste of what is in the pack. Every model shares the same stud style, so anything you place sits naturally next to everything else.',
+        'groups': [
+            {'t': 'Vehicles', 'i': [
+                'Steam train', 'Helicopter', 'Fire truck', 'Cars', 'Pirate ship']},
+            {'t': 'Animals', 'i': [
+                'Sheep', 'Fox', 'Penguin', 'Pig']},
+            {'t': 'Buildings &amp; landmarks', 'i': [
+                'Windmill', 'Lighthouse', 'Ferris wheel', 'Carousel']},
+            {'t': 'Rewards &amp; currency', 'i': [
+                'Treasure chests', 'Mystery blocks', 'Coins, cash and money bags',
+                'Crystals', 'Eggs', 'Spin wheel']},
+            {'t': 'Scenery', 'i': [
+                'Trees', 'Clouds', 'Hot air balloons', 'Blimp']},
+        ],
+        'premKey': STUDPACK_KEY,
+        'premPrice': '$14.99',
+        'paidName': 'Asset Pack',
+        'featsLabel': 'Highlights',
+        'priceNote': 'Instant download',
+        'buy_paid': [
+            '400+ stud-style models',
+            '11 categories',
+            'Drag and drop into Studio',
+            'One consistent art style',
+        ],
+        'media': [
+            {'type': 'image', 'src': '/images/StudAssetPackMain.jpg'},
+        ],
+        'ogimg': '/images/StudAssetPackMain.jpg',
+    },
     # ------------------------------------------------------------------
     {
         'key': 'asmr-needoh',
@@ -535,6 +576,63 @@ PRODUCTS = [
             {'name': 'ASMRKeyboard', 'kind': 'LocalScript', 'file': '/scripts/asmr-keyboard/ASMRKeyboard.lua'},
             {'name': 'KeyColour', 'kind': 'Script', 'file': '/scripts/asmr-keyboard/KeyColour.lua'},
         ],
+    },
+    # ------------------------------------------------------------------
+    {
+        'key': 'essential-icon-pack',
+        'slug': '/systems/essential-icon-pack/',
+        'title': 'Essential Icon Pack',
+        'meta': '34 glossy cartoon icons for Roblox UI, each with and without an outline: currency, boosts, rewards, pets, shop and more. Transparent PNGs. Built by Vectorist.',
+        'lead': '34 glossy, hand-drawn cartoon icons covering the things almost every Roblox game needs: currency, boosts, rewards, pets, shops and menus. Each one comes with and without an outline, as a high-resolution transparent PNG with identical padding, so they line up in your UI without any fiddling.',
+        'banner': '''    <div class="ffpartner">
+      <span class="ffpartner-b">Partner</span>
+      <span class="ffpartner-t">Built by <b>Vectorist</b>. On sale here, and supported by them directly.</span>
+    </div>
+''',
+        'singleTier': True,
+        'tiers': False,
+        'groups_sub': 'Every icon comes in two versions, outlined and outline-free, for 68 images in total. Future updates are included.',
+        'groups': [
+            {'t': 'Currency &amp; shop', 'i': [
+                'Coin', 'Gem', 'Shop', 'Backpack']},
+            {'t': 'Boosts &amp; combat', 'i': [
+                'Flame', 'Lightning bolt', 'Luck clover', 'Potion', 'Dumbbell', 'Sword']},
+            {'t': 'Rewards', 'i': [
+                'Present', 'Spin wheel', 'Calendar', 'Timer',
+                'Chest: closed, open, coins and gems']},
+            {'t': 'Progression &amp; pets', 'i': [
+                'Quest scroll', 'Rebirth', 'Star', 'Trophy',
+                'Egg', 'Index', 'Paw print']},
+            {'t': 'Interface &amp; social', 'i': [
+                'Arrows: up, down, left, right', 'Padlock: locked and unlocked',
+                'Settings', 'Friends', 'Trade']},
+        ],
+        'premKey': ICONPACK_KEY,
+        'premPrice': '$2.99',
+        'paidName': 'Icon Pack',
+        'featsLabel': 'Highlights',
+        'priceNote': 'Instant download',
+        'buyFoot': 'Sold by Vectorist. Checkout opens on their store.',
+        'buy_paid': [
+            '34 icons, 68 images',
+            'Outline and no-outline versions',
+            'High-res transparent PNGs',
+            'Identical padding on every icon',
+            'Future updates included',
+        ],
+        'extraBtns': [
+            {'label': 'Try it in Roblox', 'href': 'https://www.roblox.com/games/73350789229689', 'icon': 'play'},
+            {'label': 'Vectorist terms', 'href': 'https://vectorist.co/terms/', 'icon': 'doc'},
+        ],
+        'media': [
+            {'type': 'image', 'src': '/images/IconPackMain.jpg'},
+            {'type': 'image', 'src': '/images/IconPack1.jpg'},
+            {'type': 'image', 'src': '/images/IconPack2.jpg'},
+        ],
+        'ogimg': '/images/IconPackMain.jpg',
+        'pitch': ('Want to see your product on this page?',
+                  'If you have built something for Roblox and think it fits here, get in touch and we can work something out.',
+                  'Get in touch', '/contact/'),
     },
     # ------------------------------------------------------------------
     {

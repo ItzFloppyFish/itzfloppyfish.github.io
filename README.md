@@ -43,6 +43,7 @@ Open `_gen.py` and fill the block marked **VALUES STILL NEEDED**:
 | `BUTTER_PAID_KEY` | Payhip key for the butter drop-in build |
 | `BUTTER_VIDEO_ID` | 11-char YouTube id. Leaving it blank hides the video slide and the tutorial button, it does not break the page. |
 | `UIPACK_KEY` | Payhip key for the Essential STUD UI Pack |
+| `STUDPACK_KEY` | Payhip key for the Ultimate Stud Asset Pack |
 
 Any key left as `TODO_...` renders its button greyed out and unclickable
 instead of sending a buyer to a dead Payhip link. Re-run `python3 _gen.py`
@@ -58,6 +59,15 @@ after editing.
 | `banner` | Raw HTML inserted under the hero, used for the partner notice. |
 | `groups` | Category feature grid instead of free/paid tier cards. |
 | `extraBtns` | Extra buttons under the buy button (icon keys: `play`, `doc`). |
+
+On the listing cards, `pill:"..."` replaces the default `Drop-in` label on a
+paid product's pill (the Stud pack uses `Asset Pack`).
+
+## Prices
+
+All prices are USD. Write them as plain `$4.99` in `_gen.py` and the listing
+arrays; `js/product.js` and `_gen.py` add the small `USD` tag (`.ff-cur`) after
+the figure. Don't type `USD` into the price strings.
 
 ## Colour rules
 
